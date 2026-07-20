@@ -10,12 +10,12 @@ vendors, employees, or transactions.
 
 ## Screenshots
 
-| Before — raw AP log | After — scored & flagged |
-|---|---|
+| Before — raw AP log                            | After — scored & flagged                     |
+| ----------------------------------------------- | --------------------------------------------- |
 | ![Before tab](docs/images/dashboard_before.png) | ![After tab](docs/images/dashboard_after.png) |
 
-| Detection accuracy vs. synthetic ground truth |
-|---|
+| Detection accuracy vs. synthetic ground truth       |
+| --------------------------------------------------- |
 | ![Accuracy tab](docs/images/dashboard_accuracy.png) |
 
 ## Why rule-based, not ML
